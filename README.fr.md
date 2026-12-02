@@ -121,7 +121,7 @@ finitions mobile et accessibilité : texte d’au moins 12 px et cibles tactiles
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`.
+Apache-2.0 — voir le fichier `LICENSE`.
 
 ## Auteur
 

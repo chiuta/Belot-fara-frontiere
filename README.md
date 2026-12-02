@@ -76,7 +76,7 @@ Verified in the code and in tests:
 - The rules were checked through public pages (Pagat, belot.md, belot.bg, Wikipedia) read through automatic summaries, not from printed rulebooks; regional nuances may be summarised wrongly. The term "24" for capot could not be verified in a source and is not used.
 - The AI is honest (it does not see the hidden cards) but is not an expert: level 2 is a good table player; in bidding it uses short simulations; it models the opponents with its own heuristic, so it may prefer to wait where a human would pull the trumps.
 - It is not a game of chance with a stake: no money, prizes or accounts.
-- MIT License (see below).
+- Apache License 2.0 (see below).
 
 ## Sources
 
@@ -124,7 +124,7 @@ mobile and accessibility polish: text at least 12 px and touch targets at least 
 
 ## License
 
-MIT — see the `LICENSE` file.
+Apache-2.0 — see the `LICENSE` file.
 
 ## Author
 

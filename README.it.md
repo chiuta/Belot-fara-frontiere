@@ -121,7 +121,7 @@ rifiniture per mobile e accessibilità: testo di almeno 12 px e aree tattili di 
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`.
+Apache-2.0 — vedi il file `LICENSE`.
 
 ## Autore
 

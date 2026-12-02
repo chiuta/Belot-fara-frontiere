@@ -127,7 +127,7 @@ finisaje pentru mobil și accesibilitate: text de cel puțin 12 px și ținte ta
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`.
+Apache-2.0 — vezi fișierul `LICENSE`.
 
 ## Autor
 

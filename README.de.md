@@ -73,7 +73,7 @@ Im Code und in Tests geprüft:
 - Die Regeln wurden über öffentliche Seiten (Pagat, belot.md, belot.bg, Wikipedia) geprüft, die durch automatische Zusammenfassungen gelesen wurden, nicht aus gedruckten Regelwerken; regionale Nuancen können falsch zusammengefasst sein. Der Begriff „24“ für den Capot ließ sich in keiner Quelle prüfen und wird nicht verwendet.
 - Die KI ist ehrlich (sie sieht die verdeckten Karten nicht), aber keine Expertin: Stufe 2 ist ein guter Tischspieler; beim Reizen nutzt sie kurze Simulationen; sie modelliert die Gegner mit ihrer eigenen Heuristik und zieht daher möglicherweise das Abwarten vor, wo ein Mensch die Trümpfe ziehen würde.
 - Es ist kein Glücksspiel mit Einsatz: kein Geld, keine Preise, keine Konten.
-- MIT-Lizenz (siehe unten).
+- Apache-2.0-Lizenz (siehe unten).
 
 ## Quellen
 
@@ -121,7 +121,7 @@ Feinschliff für Mobilgeräte und Barrierefreiheit: Text mit mindestens 12 px un
 
 ## Lizenz
 
-MIT — siehe Datei `LICENSE`.
+Apache-2.0 — siehe Datei `LICENSE`.
 
 ## Autor
 

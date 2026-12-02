@@ -121,7 +121,7 @@ melhorias para telemóvel e acessibilidade: texto de pelo menos 12 px e áreas t
 
 ## Licença
 
-MIT — veja o ficheiro `LICENSE`.
+Apache-2.0 — veja o ficheiro `LICENSE`.
 
 ## Autor
 

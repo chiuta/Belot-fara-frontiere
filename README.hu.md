@@ -73,7 +73,7 @@ A kódban és a tesztekben ellenőrizve:
 - A szabályokat nyilvános oldalakon keresztül ellenőriztem (Pagat, belot.md, belot.bg, Wikipedia), automatikus összefoglalókon át olvasva, nem nyomtatott szabálykönyvekből; a regionális árnyalatok rosszul lehetnek összefoglalva. A capot „24” kifejezése nem volt ellenőrizhető forrásban, és nincs használva.
 - Az MI őszinte (nem látja a rejtett lapokat), de nem szakértő: a 2. szint jó asztali játékos; licitálásnál rövid szimulációkat használ; az ellenfeleket a saját heurisztikájával modellezi, így előfordulhat, hogy várakozni választ ott, ahol egy ember lehúzná az adukat.
 - Nem téttel játszott szerencsejáték: nincs pénz, nyeremény vagy fiók.
-- MIT licenc (lásd lejjebb).
+- Apache-2.0 licenc (lásd lejjebb).
 
 ## Források
 
@@ -121,7 +121,7 @@ mobil és kisegítő finomítások: legalább 12 px-es szöveg és legalább 24 
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt.
+Apache-2.0 — lásd a `LICENSE` fájlt.
 
 ## Szerző
 

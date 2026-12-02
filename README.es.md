@@ -121,7 +121,7 @@ mejoras para móvil y accesibilidad: texto de al menos 12 px y áreas táctiles 
 
 ## Licencia
 
-MIT — consulta el archivo `LICENSE`.
+Apache-2.0 — consulta el archivo `LICENSE`.
 
 ## Autor
 

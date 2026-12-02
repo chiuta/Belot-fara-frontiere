@@ -73,7 +73,7 @@ Verificado en el código y en las pruebas:
 - Las reglas se verificaron a través de páginas públicas (Pagat, belot.md, belot.bg, Wikipedia) leídas mediante resúmenes automáticos, no a partir de reglamentos impresos; los matices regionales pueden estar resumidos erróneamente. El término «24» para el capot no pudo verificarse en una fuente y no se usa.
 - La IA es honesta (no ve las cartas ocultas), pero no es una experta: el nivel 2 es un buen jugador de mesa; en la subasta usa simulaciones cortas; modela a los adversarios con su propia heurística, por lo que puede preferir esperar donde un humano sacaría los triunfos.
 - No es un juego de azar con apuesta: sin dinero, premios ni cuentas.
-- Licencia MIT (véase más abajo).
+- Licencia Apache-2.0 (véase más abajo).
 
 ## Fuentes
 

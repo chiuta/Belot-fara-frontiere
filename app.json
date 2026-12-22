@@ -16,13 +16,13 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1077732,
-  "sha256": "b3bbb3f7732c0fde777070431bd0c5f28ce5bd4e2660d8302bcded653c958fe1",
+  "sizeBytes": 1080170,
+  "sha256": "fb96b0c04ae6483a1dc0c7809751bf63b69a4f64e1b40a25272574b8ba80cd6c",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×10",
+      "script-src": "sha256×11",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "'none'",
